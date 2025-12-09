@@ -1,0 +1,11 @@
+#tensorflow~=1.15.3
+#tensorflow-gpu~=1.15.3
+#opencv-python
+#imageai~=2.1.6
+#protobuf<=3.20
+
+tensorflow==2.2.0
+opencv-python
+imageai~=2.1.6
+protobuf<3.20
+
